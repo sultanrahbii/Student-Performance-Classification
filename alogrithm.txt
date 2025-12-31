@@ -1,0 +1,16 @@
+Algorithm ClassifyStudentPerformance
+Input: List of students with GPA scores
+Output: Each student assigned a performance category (High, Medium, Low)
+
+Begin
+    For each student in the list do
+        If GPA >= 3.5 then
+            Assign category = "High"
+        Else if GPA >= 2.5 and GPA < 3.5 then
+            Assign category = "Medium"
+        Else
+            Assign category = "Low"
+        End If
+        Print student name and assigned category
+    End For
+End
