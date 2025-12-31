@@ -4,7 +4,7 @@ Output: Each student assigned a performance category (High, Medium, Low)
 
 Begin
     For each student in the list do
-        If GPA >= 3.5 then
+        If GPA >= 3.6 then
             Assign category = "High"
         Else if GPA >= 2.5 and GPA < 3.5 then
             Assign category = "Medium"
